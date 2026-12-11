@@ -23,8 +23,7 @@ Every project runs on seeded synthetic data, so it can be rebuilt from scratch w
 | [Delivery fee revenue model](https://github.com/hunt511711/delivery-fee-revenue-model) | Three store delivery fee designs projected with a store response simulation, fee burden by store size and a live-formula Excel planner | Python, DuckDB SQL, Excel |
 | [Supply chain SQL cookbook](https://github.com/hunt511711/supply-chain-sql-cookbook) | 17 SQL recipes for fill rate, ABC, stockout streaks, cost as of date, dock-to-stock and data quality, each checked against pandas | SQL (DuckDB, T-SQL notes) |
 | [Excel VBA reporting toolkit](https://github.com/hunt511711/excel-vba-reporting-toolkit) | Six VBA modules that combine weekly files, check the data, build the report and prepare one Outlook draft per DC | Excel, VBA |
-
-An AI analytics assistant is on the way.
+| [AI analytics assistant](https://github.com/hunt511711/ai-analytics-agent) | Plain-English warehouse questions answered with checked SQL: a Claude tool loop, a SQL guard on a read-only database, a rule-based baseline and an eval set scored against pandas | Python, Claude API, DuckDB SQL |
 
 ## How I work
 
