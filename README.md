@@ -20,8 +20,11 @@ Every project runs on seeded synthetic data, so it can be rebuilt from scratch w
 | [Route optimization](https://github.com/hunt511711/route-optimization) | Weekly store routes rebuilt with a savings solver, 2-opt and day re-balancing: 34% lower weekly cost and 3 fewer tractors | Python, operations research |
 | [New item demand proxy](https://github.com/hunt511711/new-item-demand-proxy) | Forecasts for items with no history from similar existing items, backtested against category averages | Python, pandas |
 | [On-time delivery tracker](https://github.com/hunt511711/on-time-delivery-tracker) | Two DCs' weekly files in different formats turned into one on-time table, a reasons Pareto and a weekly Excel report | Python, Power Query M, DuckDB SQL, Excel |
+| [Delivery fee revenue model](https://github.com/hunt511711/delivery-fee-revenue-model) | Three store delivery fee designs projected with a store response simulation, fee burden by store size and a live-formula Excel planner | Python, DuckDB SQL, Excel |
+| [Supply chain SQL cookbook](https://github.com/hunt511711/supply-chain-sql-cookbook) | 17 SQL recipes for fill rate, ABC, stockout streaks, cost as of date, dock-to-stock and data quality, each checked against pandas | SQL (DuckDB, T-SQL notes) |
+| [Excel VBA reporting toolkit](https://github.com/hunt511711/excel-vba-reporting-toolkit) | Six VBA modules that combine weekly files, check the data, build the report and prepare one Outlook draft per DC | Excel, VBA |
 
-More projects are on the way, including a delivery fee model, a supply chain SQL cookbook, Excel VBA reporting tools and an AI analytics assistant.
+An AI analytics assistant is on the way.
 
 ## How I work
 
