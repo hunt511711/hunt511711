@@ -16,8 +16,12 @@ Every project runs on seeded synthetic data, so it can be rebuilt from scratch w
 | [Fabric medallion pipeline](https://github.com/hunt511711/fabric-medallion-pipeline) | Messy WMS extracts cleaned through bronze, silver and gold, with incremental loads and data quality checks | Microsoft Fabric, Spark SQL, DuckDB, T-SQL |
 | [Small parcel SKU profitability](https://github.com/hunt511711/small-parcel-sku-profitability) | Which SKUs lose money after carton fit, dimensional weight and zone rates, and four ways to fix it | Python, SQL, pandas |
 | [DC labor FTE forecast](https://github.com/hunt511711/dc-labor-fte-forecast) | Weekly volume forecast with a backtest, converted to FTE, overtime and temp needs, plus a live-formula Excel plan | Python, statsmodels, Excel |
+| [Inventory health analytics](https://github.com/hunt511711/inventory-health-analytics) | ABC-XYZ segmentation of 800 items in 6 DCs, excess and dead stock, and simulated reorder settings that cut inventory a third while raising fill rate | Python, DuckDB SQL, pandas |
+| [Route optimization](https://github.com/hunt511711/route-optimization) | Weekly store routes rebuilt with a savings solver, 2-opt and day re-balancing: 34% lower weekly cost and 3 fewer tractors | Python, operations research |
+| [New item demand proxy](https://github.com/hunt511711/new-item-demand-proxy) | Forecasts for items with no history from similar existing items, backtested against category averages | Python, pandas |
+| [On-time delivery tracker](https://github.com/hunt511711/on-time-delivery-tracker) | Two DCs' weekly files in different formats turned into one on-time table, a reasons Pareto and a weekly Excel report | Python, Power Query M, DuckDB SQL, Excel |
 
-More projects are on the way: inventory health, route planning, delivery tracking and an AI analytics assistant.
+More projects are on the way, including a delivery fee model, a supply chain SQL cookbook, Excel VBA reporting tools and an AI analytics assistant.
 
 ## How I work
 
